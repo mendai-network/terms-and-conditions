@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mendai Terms and Conditions" />
+  <meta name="theme-color" content="#5B3FF5" />
+  <title>Mendai Terms and Conditions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --mendai-purple: #5B3FF5;
+      --mendai-purple-soft: #F0EDFF;
+      --mendai-purple-border: #DED8FF;
+      --heading-black: #111111;
+      --body-grey: #717171;
+      --page-background: #F8F7FC;
+      --card-background: #FFFFFF;
+      --border: #E9E7F0;
+      --shadow: 0 18px 50px rgba(40, 30, 90, 0.08);
+      --radius-large: 28px;
+      --radius-medium: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--page-background);
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(circle at top right, rgba(91, 63, 245, 0.08), transparent 32rem),
+        var(--page-background);
+      color: var(--body-grey);
+      font-family: "DM Sans", Arial, sans-serif;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-header {
+      width: 100%;
+      padding: 22px clamp(20px, 5vw, 72px);
+      border-bottom: 1px solid rgba(222, 216, 255, 0.78);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .site-header-inner {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      color: var(--mendai-purple);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      text-decoration: none;
+    }
+
+    .header-label {
+      color: var(--heading-black);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .page-shell {
+      width: min(1120px, calc(100% - 40px));
+      margin: 54px auto 72px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(34px, 6vw, 72px);
+      border: 1px solid var(--mendai-purple-border);
+      border-radius: var(--radius-large);
+      background: var(--card-background);
+      box-shadow: var(--shadow);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      right: -110px;
+      top: -130px;
+      border-radius: 50%;
+      background: rgba(91, 63, 245, 0.10);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--mendai-purple-soft);
+      color: var(--mendai-purple);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 22px 0 12px;
+      color: var(--mendai-purple);
+      font-size: clamp(36px, 7vw, 68px);
+      font-weight: 700;
+      letter-spacing: -0.055em;
+      line-height: 1.04;
+    }
+
+    .subtitle {
+      max-width: 760px;
+      margin: 0;
+      color: var(--heading-black);
+      font-size: clamp(17px, 2.2vw, 22px);
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .metadata-item {
+      min-width: 210px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #FCFCFE;
+    }
+
+    .metadata-label {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--heading-black);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .metadata-value {
+      color: var(--body-grey);
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(230px, 290px) minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+      margin-top: 28px;
+    }
+
+    .toc-card {
+      position: sticky;
+      top: 98px;
+      max-height: calc(100vh - 120px);
+      overflow: auto;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-medium);
+      background: var(--card-background);
+      box-shadow: 0 12px 34px rgba(40, 30, 90, 0.06);
+      scrollbar-width: thin;
+      scrollbar-color: var(--mendai-purple-border) transparent;
+    }
+
+    .toc-card h2 {
+      margin: 0 0 14px;
+      color: var(--heading-black);
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toc-list li + li {
+      margin-top: 4px;
+    }
+
+    .toc-list a {
+      display: grid;
+      grid-template-columns: 30px 1fr;
+      gap: 8px;
+      padding: 8px;
+      border-radius: 10px;
+      color: var(--body-grey);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.35;
+      text-decoration: none;
+      transition: background 160ms ease, color 160ms ease;
+    }
+
+    .toc-list a:hover,
+    .toc-list a:focus-visible {
+      background: var(--mendai-purple-soft);
+      color: var(--mendai-purple);
+      outline: none;
+    }
+
+    .toc-list span {
+      color: var(--mendai-purple);
+      font-weight: 700;
+    }
+
+    .policy-card {
+      padding: clamp(24px, 4vw, 46px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-large);
+      background: var(--card-background);
+      box-shadow: 0 14px 40px rgba(40, 30, 90, 0.06);
+    }
+
+    .policy-section {
+      scroll-margin-top: 112px;
+    }
+
+    .policy-section + .policy-section {
+      margin-top: 42px;
+      padding-top: 42px;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+      margin-bottom: 16px;
+    }
+
+    .section-number {
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--mendai-purple-soft);
+      color: var(--mendai-purple);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      margin: 4px 0 0;
+      color: var(--mendai-purple);
+      font-size: clamp(21px, 3vw, 27px);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.3;
+    }
+
+    .section-content {
+      padding-left: 58px;
+    }
+
+    .section-content p {
+      margin: 0 0 15px;
+      color: var(--body-grey);
+    }
+
+    .section-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-content ul {
+      margin: 10px 0 18px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .section-content li {
+      position: relative;
+      padding-left: 23px;
+      color: var(--body-grey);
+    }
+
+    .section-content li + li {
+      margin-top: 8px;
+    }
+
+    .section-content li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 0.78em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--mendai-purple);
+      transform: translateY(-50%);
+    }
+
+    .inline-link {
+      color: var(--mendai-purple);
+      font-weight: 600;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .footer {
+      margin-top: 28px;
+      padding: 26px 20px;
+      text-align: center;
+      color: var(--body-grey);
+      font-size: 13px;
+    }
+
+    .footer strong {
+      color: var(--heading-black);
+      font-weight: 700;
+    }
+
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 14px;
+      padding: 10px 15px;
+      border: 1px solid var(--mendai-purple-border);
+      border-radius: 999px;
+      background: var(--card-background);
+      color: var(--mendai-purple);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    @media (max-width: 900px) {
+      .content-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .toc-card {
+        position: static;
+        max-height: none;
+      }
+
+      .toc-list {
+        columns: 2;
+        column-gap: 20px;
+      }
+
+      .toc-list li {
+        break-inside: avoid;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .site-header {
+        padding: 17px 20px;
+      }
+
+      .header-label {
+        display: none;
+      }
+
+      .page-shell {
+        width: min(100% - 24px, 1120px);
+        margin-top: 22px;
+        margin-bottom: 42px;
+      }
+
+      .hero {
+        padding: 28px 22px;
+        border-radius: 22px;
+      }
+
+      .metadata {
+        display: grid;
+      }
+
+      .metadata-item {
+        min-width: 0;
+      }
+
+      .toc-card,
+      .policy-card {
+        border-radius: 20px;
+      }
+
+      .toc-list {
+        columns: 1;
+      }
+
+      .policy-card {
+        padding: 25px 20px;
+      }
+
+      .section-heading {
+        grid-template-columns: 38px minmax(0, 1fr);
+        gap: 11px;
+      }
+
+      .section-number {
+        width: 38px;
+        height: 38px;
+        border-radius: 11px;
+        font-size: 12px;
+      }
+
+      .section-heading h2 {
+        margin-top: 3px;
+      }
+
+      .section-content {
+        padding-left: 0;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .toc-card,
+      .back-to-top {
+        display: none;
+      }
+
+      body {
+        background: #FFFFFF;
+        font-size: 11pt;
+      }
+
+      .page-shell {
+        width: 100%;
+        margin: 0;
+      }
+
+      .hero,
+      .policy-card {
+        border: none;
+        box-shadow: none;
+      }
+
+      .content-grid {
+        display: block;
+      }
+
+      .policy-section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="#top" aria-label="Mendai home">Mendai</a>
+      <span class="header-label">Terms &amp; Conditions</span>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <span class="eyebrow">Legal &amp; Terms</span>
+      <h1 id="page-title">Mendai Terms and Conditions</h1>
+      <p class="subtitle">Part 1 – Introduction, Definitions, Eligibility, Accounts, AI Matching, and User Responsibilities</p>
+
+      <div class="metadata" aria-label="Terms dates">
+        <div class="metadata-item">
+          <span class="metadata-label">Effective Date</span>
+          <span class="metadata-value">07/01/2026</span>
+        </div>
+        <div class="metadata-item">
+          <span class="metadata-label">Last Updated</span>
+          <span class="metadata-value">07/25/2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="content-grid">
+      <nav class="toc-card" aria-label="Terms and conditions contents">
+        <h2>Contents</h2>
+        <ol class="toc-list">
+          <li><a href="#section-1"><span>01</span>Welcome to Mendai</a></li><li><a href="#section-2"><span>02</span>Our Mission</a></li><li><a href="#section-3"><span>03</span>Definitions</a></li><li><a href="#section-4"><span>04</span>Acceptance of These Terms</a></li><li><a href="#section-5"><span>05</span>Eligibility</a></li><li><a href="#section-6"><span>06</span>Account Registration</a></li><li><a href="#section-7"><span>07</span>Username Policy</a></li><li><a href="#section-8"><span>08</span>AI Matching</a></li><li><a href="#section-9"><span>09</span>AI Guide</a></li><li><a href="#section-10"><span>10</span>No Mental Health Services</a></li><li><a href="#section-11"><span>11</span>User Responsibility</a></li><li><a href="#section-12"><span>12</span>Meeting Other Users</a></li><li><a href="#section-13"><span>13</span>No Background Checks</a></li><li><a href="#section-14"><span>14</span>User Conduct</a></li><li><a href="#section-15"><span>15</span>Reporting Violations</a></li><li><a href="#section-16"><span>16</span>Enforcement</a></li><li><a href="#section-17"><span>17</span>Reservation of Rights</a></li><li><a href="#section-18"><span>18</span>Ownership of User Content</a></li><li><a href="#section-19"><span>19</span>License Granted to Mendai</a></li><li><a href="#section-20"><span>20</span>AI Processing</a></li><li><a href="#section-21"><span>21</span>AI Memory</a></li><li><a href="#section-22"><span>22</span>Public Content</a></li><li><a href="#section-23"><span>23</span>Private Messages</a></li><li><a href="#section-24"><span>24</span>Voice, Video, and Calls</a></li><li><a href="#section-25"><span>25</span>Community Content</a></li><li><a href="#section-26"><span>26</span>Copyright Policy</a></li><li><a href="#section-27"><span>27</span>Trademark Rights</a></li><li><a href="#section-28"><span>28</span>Software License</a></li><li><a href="#section-29"><span>29</span>Feedback</a></li><li><a href="#section-30"><span>30</span>User Safety</a></li><li><a href="#section-31"><span>31</span>Identity Verification</a></li><li><a href="#section-32"><span>32</span>Premium Services</a></li><li><a href="#section-33"><span>33</span>Billing</a></li><li><a href="#section-34"><span>34</span>Free Trials</a></li><li><a href="#section-35"><span>35</span>Refunds</a></li><li><a href="#section-36"><span>36</span>Pricing</a></li><li><a href="#section-37"><span>37</span>Promotions</a></li><li><a href="#section-38"><span>38</span>Data Storage</a></li><li><a href="#section-39"><span>39</span>Backups</a></li><li><a href="#section-40"><span>40</span>Privacy</a></li><li><a href="#section-41"><span>41</span>Security</a></li><li><a href="#section-42"><span>42</span>Third-Party Services</a></li><li><a href="#section-43"><span>43</span>Beta Features</a></li><li><a href="#section-44"><span>44</span>Future Features</a></li><li><a href="#section-45"><span>45</span>Prohibited Activities</a></li><li><a href="#section-46"><span>46</span>Artificial Intelligence Misuse</a></li><li><a href="#section-47"><span>47</span>Fraud Prevention</a></li><li><a href="#section-48"><span>48</span>Reporting Illegal Activity</a></li><li><a href="#section-49"><span>49</span>Suspension of Accounts</a></li><li><a href="#section-50"><span>50</span>Permanent Termination</a></li><li><a href="#section-51"><span>51</span>Effect of Termination</a></li><li><a href="#section-52"><span>52</span>Service Availability</a></li><li><a href="#section-53"><span>53</span>Changes to the Service</a></li><li><a href="#section-54"><span>54</span>Disclaimer of Warranties</a></li><li><a href="#section-55"><span>55</span>User Interactions Disclaimer</a></li><li><a href="#section-56"><span>56</span>No Guarantee of Results</a></li><li><a href="#section-57"><span>57</span>Limitation of Liability</a></li><li><a href="#section-58"><span>58</span>Liability Cap</a></li><li><a href="#section-59"><span>59</span>Indemnification</a></li><li><a href="#section-60"><span>60</span>Release of Claims Between Users</a></li><li><a href="#section-61"><span>61</span>Electronic Communications</a></li><li><a href="#section-62"><span>62</span>Notices</a></li><li><a href="#section-63"><span>63</span>Governing Law</a></li><li><a href="#section-64"><span>64</span>Jurisdiction</a></li><li><a href="#section-65"><span>65</span>Informal Resolution</a></li><li><a href="#section-66"><span>66</span>Binding Arbitration</a></li><li><a href="#section-67"><span>67</span>Class Action Waiver</a></li><li><a href="#section-68"><span>68</span>Jury Trial Waiver</a></li><li><a href="#section-69"><span>69</span>Injunctive Relief</a></li><li><a href="#section-70"><span>70</span>Force Majeure</a></li><li><a href="#section-71"><span>71</span>Export Compliance</a></li><li><a href="#section-72"><span>72</span>Assignment</a></li><li><a href="#section-73"><span>73</span>Third-Party Beneficiaries</a></li><li><a href="#section-74"><span>74</span>Entire Agreement</a></li><li><a href="#section-75"><span>75</span>Severability</a></li><li><a href="#section-76"><span>76</span>No Waiver</a></li><li><a href="#section-77"><span>77</span>Survival</a></li><li><a href="#section-78"><span>78</span>Relationship of the Parties</a></li><li><a href="#section-79"><span>79</span>Headings</a></li><li><a href="#section-80"><span>80</span>Language</a></li><li><a href="#section-81"><span>81</span>App Store Terms</a></li><li><a href="#section-82"><span>82</span>International Users</a></li><li><a href="#section-83"><span>83</span>Changes to These Terms</a></li><li><a href="#section-84"><span>84</span>Contact Information</a></li><li><a href="#section-85"><span>85</span>Final Acknowledgment</a></li>
+        </ol>
+      </nav>
+
+      <article class="policy-card" aria-label="Mendai Terms and Conditions">
+        <section class="policy-section" id="section-1">
+  <div class="section-heading">
+    <span class="section-number">01</span>
+    <h2>Welcome to Mendai</h2>
+  </div>
+  <div class="section-content">
+    <p>Welcome to Mendai (“Mendai,” “we,” “our,” or “us”).</p><p>Mendai is an artificial intelligence-powered social networking platform that assists users in discovering and communicating with other individuals through AI-generated compatibility recommendations, conversations, and other community features.</p><p>These Terms and Conditions (“Terms”) constitute a legally binding agreement between you (“User,” “you,” or “your”) and Mendai governing your access to and use of:</p><ul><li>the Mendai mobile applications;</li><li>all websites owned by Mendai;</li><li>AI Guide features;</li><li>AI matching technology;</li><li>messaging systems;</li><li>community features;</li><li>future Mendai products and services;</li><li>all related software, updates, APIs, and digital services.</li></ul><p>By downloading, accessing, creating an account, or otherwise using Mendai, you acknowledge that you have read, understood, and agree to be legally bound by these Terms.</p><p>If you do not agree to these Terms, you must immediately discontinue use of the Service.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-2">
+  <div class="section-heading">
+    <span class="section-number">02</span>
+    <h2>Our Mission</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai is designed to help connect individuals through artificial intelligence by recommending people who may share similar experiences, interests, goals, personalities, or life situations.</p><p>Mendai is intended to encourage meaningful conversations and social interaction.</p><p>Mendai is not intended to guarantee friendships, relationships, emotional support, therapy, counseling, employment, financial success, medical treatment, or any specific outcome.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-3">
+  <div class="section-heading">
+    <span class="section-number">03</span>
+    <h2>Definitions</h2>
+  </div>
+  <div class="section-content">
+    <p>For purposes of these Terms:</p><p>Account means your registered Mendai profile.</p><p>AI means artificial intelligence systems, machine learning models, recommendation engines, natural language processing models, automated decision systems, and related technologies.</p><p>AI Guide means Mendai’s conversational artificial intelligence assistant.</p><p>AI Match means any recommendation generated through artificial intelligence.</p><p>Content means all text, photos, videos, audio, usernames, profile information, messages, comments, reactions, uploads, and any other information.</p><p>Community Standards means Mendai’s rules governing acceptable behavior.</p><p>Service means every product, application, feature, website, API, software update, and future functionality offered by Mendai.</p><p>User means any person accessing the Service.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-4">
+  <div class="section-heading">
+    <span class="section-number">04</span>
+    <h2>Acceptance of These Terms</h2>
+  </div>
+  <div class="section-content">
+    <p>By accessing or using the Service, you represent and warrant that:</p><ul><li>you have legal authority to enter into this agreement;</li><li>you understand these Terms;</li><li>you agree to comply with these Terms;</li><li>you agree to comply with applicable laws;</li><li>you will use Mendai responsibly.</li></ul><p>If you are using Mendai on behalf of a business or organization, you represent that you have authority to bind that organization.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-5">
+  <div class="section-heading">
+    <span class="section-number">05</span>
+    <h2>Eligibility</h2>
+  </div>
+  <div class="section-content">
+    <p>You may only use Mendai if:</p><ul><li>you satisfy the minimum age required under applicable law;</li><li>you are legally capable of entering contracts;</li><li>your use is not prohibited by law;</li><li>you have not previously been permanently banned from Mendai.</li></ul><p>We reserve the right to request age verification at any time.</p><p>Failure to verify your age may result in account suspension or deletion.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-6">
+  <div class="section-heading">
+    <span class="section-number">06</span>
+    <h2>Account Registration</h2>
+  </div>
+  <div class="section-content">
+    <p>You agree to provide truthful, accurate, and complete information when creating an account.</p><p>You agree not to:</p><ul><li>impersonate another individual;</li><li>use false identities;</li><li>create accounts for fraudulent purposes;</li><li>share accounts;</li><li>sell accounts;</li><li>transfer accounts without permission.</li></ul><p>You are solely responsible for maintaining the confidentiality of your login credentials.</p><p>You are responsible for every action taken through your account.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-7">
+  <div class="section-heading">
+    <span class="section-number">07</span>
+    <h2>Username Policy</h2>
+  </div>
+  <div class="section-content">
+    <p>Usernames may not:</p><ul><li>impersonate another individual;</li><li>infringe trademarks;</li><li>contain hate speech;</li><li>contain obscenity;</li><li>intentionally mislead other users;</li><li>violate intellectual property rights.</li></ul><p>Mendai may change usernames at its sole discretion.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-8">
+  <div class="section-heading">
+    <span class="section-number">08</span>
+    <h2>AI Matching</h2>
+  </div>
+  <div class="section-content">
+    <p>One of Mendai’s primary features is AI-powered compatibility recommendations.</p><p>You acknowledge and agree that:</p><p>AI recommendations are generated automatically using algorithms.</p><p>Recommendations may rely on:</p><ul><li>profile information;</li><li>conversations;</li><li>preferences;</li><li>interests;</li><li>activity;</li><li>optional information you provide;</li><li>other signals permitted by our Privacy Policy.</li></ul><p>AI-generated recommendations:</p><ul><li>are estimates only;</li><li>may contain errors;</li><li>are not guaranteed;</li><li>may be inaccurate;</li><li>may change over time.</li></ul><p>Mendai makes no representation that:</p><ul><li>any recommended person is compatible;</li><li>any friendship will develop;</li><li>any relationship will succeed;</li><li>conversations will continue;</li><li>users are truthful.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-9">
+  <div class="section-heading">
+    <span class="section-number">09</span>
+    <h2>AI Guide</h2>
+  </div>
+  <div class="section-content">
+    <p>The AI Guide is designed to provide conversational assistance.</p><p>The AI Guide:</p><ul><li>is not human;</li><li>may generate incorrect information;</li><li>may misunderstand your requests;</li><li>may hallucinate;</li><li>should not be relied upon for critical decisions.</li></ul><p>The AI Guide is not:</p><ul><li>a doctor;</li><li>therapist;</li><li>psychologist;</li><li>attorney;</li><li>accountant;</li><li>emergency responder;</li><li>financial advisor.</li></ul><p>All AI-generated responses are provided for informational and entertainment purposes only.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-10">
+  <div class="section-heading">
+    <span class="section-number">10</span>
+    <h2>No Mental Health Services</h2>
+  </div>
+  <div class="section-content">
+    <p>Although Mendai may discuss emotional wellness, personal growth, or life experiences, Mendai does not provide:</p><ul><li>psychotherapy;</li><li>counseling;</li><li>psychiatric treatment;</li><li>crisis intervention;</li><li>suicide prevention services;</li><li>licensed medical advice.</li></ul><p>If you believe you are experiencing a medical or mental health emergency, contact local emergency services or a qualified healthcare professional immediately.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-11">
+  <div class="section-heading">
+    <span class="section-number">11</span>
+    <h2>User Responsibility</h2>
+  </div>
+  <div class="section-content">
+    <p>You are solely responsible for:</p><ul><li>every message you send;</li><li>every image you upload;</li><li>every interaction with another user;</li><li>every decision you make;</li><li>every meeting you arrange;</li><li>every conversation you initiate.</li></ul><p>Mendai cannot monitor every interaction.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-12">
+  <div class="section-heading">
+    <span class="section-number">12</span>
+    <h2>Meeting Other Users</h2>
+  </div>
+  <div class="section-content">
+    <p>If you choose to communicate with or meet another user:</p><p>you do so entirely at your own risk.</p><p>Mendai does not guarantee:</p><ul><li>identity;</li><li>honesty;</li><li>intentions;</li><li>safety;</li><li>criminal history;</li><li>background;</li><li>health status.</li></ul><p>Always use caution.</p><p>Meet only in public places.</p><p>Inform trusted individuals before meeting.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-13">
+  <div class="section-heading">
+    <span class="section-number">13</span>
+    <h2>No Background Checks</h2>
+  </div>
+  <div class="section-content">
+    <p>Unless explicitly stated otherwise, Mendai does not perform comprehensive criminal background checks on every user.</p><p>Users should never assume another user has been screened.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-14">
+  <div class="section-heading">
+    <span class="section-number">14</span>
+    <h2>User Conduct</h2>
+  </div>
+  <div class="section-content">
+    <p>Users agree not to:</p><ul><li>threaten others;</li><li>stalk others;</li><li>harass others;</li><li>bully others;</li><li>discriminate;</li><li>impersonate others;</li><li>distribute malware;</li><li>hack accounts;</li><li>scrape data;</li><li>reverse engineer the Service;</li><li>upload viruses;</li><li>interfere with platform security;</li><li>spam;</li><li>send unsolicited advertising;</li><li>conduct pyramid schemes;</li><li>engage in fraud;</li><li>solicit illegal activity;</li><li>encourage violence;</li><li>exploit minors;</li><li>distribute illegal material.</li></ul><p>Violation of these rules may result in immediate termination.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-15">
+  <div class="section-heading">
+    <span class="section-number">15</span>
+    <h2>Reporting Violations</h2>
+  </div>
+  <div class="section-content">
+    <p>Users are encouraged to report:</p><ul><li>harassment;</li><li>scams;</li><li>fake profiles;</li><li>abusive content;</li><li>threats;</li><li>illegal activity;</li><li>impersonation.</li></ul><p>Reports may be investigated using automated systems and human reviewers.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-16">
+  <div class="section-heading">
+    <span class="section-number">16</span>
+    <h2>Enforcement</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may, at its sole discretion:</p><ul><li>remove content;</li><li>restrict visibility;</li><li>suspend accounts;</li><li>terminate accounts;</li><li>preserve evidence;</li><li>cooperate with law enforcement;</li><li>report criminal activity;</li><li>refuse future registration.</li></ul><p>We are under no obligation to provide advance notice before taking enforcement action where permitted by law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-17">
+  <div class="section-heading">
+    <span class="section-number">17</span>
+    <h2>Reservation of Rights</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai reserves all rights not expressly granted in these Terms.</p><p>Nothing contained herein transfers ownership of any Mendai intellectual property to any user.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-18">
+  <div class="section-heading">
+    <span class="section-number">18</span>
+    <h2>Ownership of User Content</h2>
+  </div>
+  <div class="section-content">
+    <p>You retain ownership of the content that you create and upload to Mendai.</p><p>This includes, but is not limited to:</p><ul><li>Profile photographs</li><li>Videos</li><li>Messages</li><li>Comments</li><li>Audio recordings</li><li>Usernames</li><li>Biography information</li><li>AI conversations</li><li>Status updates</li><li>Uploaded files</li><li>Any other information submitted through the Service.</li></ul><p>Nothing in these Terms transfers ownership of your original content to Mendai.</p><p>However, by uploading content to the Service, you grant Mendai the license described below.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-19">
+  <div class="section-heading">
+    <span class="section-number">19</span>
+    <h2>License Granted to Mendai</h2>
+  </div>
+  <div class="section-content">
+    <p>By submitting, uploading, transmitting, posting, or otherwise making content available through the Service, you grant Mendai a worldwide, non-exclusive, royalty-free, sublicensable, transferable license to:</p><ul><li>host;</li><li>store;</li><li>copy;</li><li>reproduce;</li><li>cache;</li><li>process;</li><li>analyze;</li><li>modify solely for technical purposes;</li><li>display;</li><li>distribute within the Service;</li><li>transmit;</li><li>back up;</li><li>adapt formatting;</li><li>improve delivery;</li><li>operate the Service.</li></ul><p>This license exists only for the purpose of operating, maintaining, securing, improving, promoting, and developing the Service.</p><p>You represent that you possess all rights necessary to grant this license.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-20">
+  <div class="section-heading">
+    <span class="section-number">20</span>
+    <h2>AI Processing</h2>
+  </div>
+  <div class="section-content">
+    <p>You understand and agree that information you voluntarily provide may be processed by artificial intelligence systems to:</p><ul><li>personalize your experience;</li><li>generate recommendations;</li><li>improve AI responses;</li><li>improve matching accuracy;</li><li>detect fraud;</li><li>identify abuse;</li><li>moderate content;</li><li>improve platform safety;</li><li>generate analytics.</li></ul><p>AI systems may summarize conversations, classify interests, identify themes, and organize information to improve the Service.</p><p>Mendai does not guarantee that AI processing will always be accurate.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-21">
+  <div class="section-heading">
+    <span class="section-number">21</span>
+    <h2>AI Memory</h2>
+  </div>
+  <div class="section-content">
+    <p>If the AI Guide includes memory functionality, you acknowledge that the AI may remember information that you voluntarily choose to share, subject to available settings and applicable law.</p><p>AI memory may be used to:</p><ul><li>personalize future conversations;</li><li>improve continuity;</li><li>provide contextual responses;</li><li>remember preferences;</li><li>improve recommendations.</li></ul><p>You should avoid sharing highly sensitive information unless you are comfortable doing so.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-22">
+  <div class="section-heading">
+    <span class="section-number">22</span>
+    <h2>Public Content</h2>
+  </div>
+  <div class="section-content">
+    <p>Some information may be visible to other users depending upon your privacy settings.</p><p>Examples include:</p><ul><li>display name;</li><li>profile photo;</li><li>biography;</li><li>interests;</li><li>community participation;</li><li>public posts;</li><li>reactions;</li><li>comments.</li></ul><p>You are solely responsible for deciding what information you choose to make public.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-23">
+  <div class="section-heading">
+    <span class="section-number">23</span>
+    <h2>Private Messages</h2>
+  </div>
+  <div class="section-content">
+    <p>Private messages are intended only for communication between participating users.</p><p>Mendai may process private messages using automated systems for purposes including:</p><ul><li>spam prevention;</li><li>malware detection;</li><li>fraud detection;</li><li>abuse prevention;</li><li>child safety;</li><li>legal compliance;</li><li>platform security.</li></ul><p>Except as permitted by applicable law or our Privacy Policy, Mendai does not sell the contents of private messages.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-24">
+  <div class="section-heading">
+    <span class="section-number">24</span>
+    <h2>Voice, Video, and Calls</h2>
+  </div>
+  <div class="section-content">
+    <p>Certain features may permit:</p><ul><li>voice messages;</li><li>video messages;</li><li>voice calls;</li><li>video calls;</li><li>livestreams.</li></ul><p>Users are solely responsible for content shared during these interactions.</p><p>Recording another individual without their consent may violate applicable law.</p><p>Users are responsible for complying with all recording and privacy laws applicable in their jurisdiction.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-25">
+  <div class="section-heading">
+    <span class="section-number">25</span>
+    <h2>Community Content</h2>
+  </div>
+  <div class="section-content">
+    <p>Content posted by users represents the opinions of those users only.</p><p>Mendai does not endorse user opinions.</p><p>Mendai is not responsible for:</p><ul><li>misinformation;</li><li>offensive language;</li><li>inaccurate advice;</li><li>personal opinions;</li><li>user disputes.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-26">
+  <div class="section-heading">
+    <span class="section-number">26</span>
+    <h2>Copyright Policy</h2>
+  </div>
+  <div class="section-content">
+    <p>Users may not upload material that infringes another person’s:</p><ul><li>copyrights;</li><li>trademarks;</li><li>patents;</li><li>trade secrets;</li><li>publicity rights;</li><li>privacy rights;</li><li>intellectual property rights.</li></ul><p>Mendai reserves the right to remove allegedly infringing content.</p><p>Repeat infringers may have accounts permanently terminated.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-27">
+  <div class="section-heading">
+    <span class="section-number">27</span>
+    <h2>Trademark Rights</h2>
+  </div>
+  <div class="section-content">
+    <p>“Mendai,” the Mendai logos, branding, designs, software, graphics, and related marks are the exclusive property of Mendai or its licensors.</p><p>Nothing in these Terms grants users permission to use Mendai trademarks without prior written authorization.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-28">
+  <div class="section-heading">
+    <span class="section-number">28</span>
+    <h2>Software License</h2>
+  </div>
+  <div class="section-content">
+    <p>Subject to compliance with these Terms, Mendai grants users a limited, revocable, non-exclusive, non-transferable license to use the application solely for its intended purpose.</p><p>Users may not:</p><ul><li>reverse engineer;</li><li>decompile;</li><li>modify;</li><li>create derivative works;</li><li>distribute;</li><li>sell;</li><li>sublicense;</li><li>exploit the software.</li></ul><p>Except where prohibited by applicable law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-29">
+  <div class="section-heading">
+    <span class="section-number">29</span>
+    <h2>Feedback</h2>
+  </div>
+  <div class="section-content">
+    <p>If you submit:</p><ul><li>suggestions;</li><li>feature requests;</li><li>ideas;</li><li>improvements;</li><li>recommendations;</li><li>bug reports;</li></ul><p>you agree that Mendai may use such feedback without restriction or compensation.</p><p>You waive any claim for payment related to voluntarily submitted feedback.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-30">
+  <div class="section-heading">
+    <span class="section-number">30</span>
+    <h2>User Safety</h2>
+  </div>
+  <div class="section-content">
+    <p>Users are encouraged to:</p><ul><li>verify identities independently;</li><li>exercise good judgment;</li><li>report suspicious behavior;</li><li>avoid sharing financial information;</li><li>avoid sharing passwords;</li><li>avoid sending money to strangers.</li></ul><p>Mendai does not guarantee user authenticity.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-31">
+  <div class="section-heading">
+    <span class="section-number">31</span>
+    <h2>Identity Verification</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may offer optional or mandatory identity verification.</p><p>Verification, when available, does not guarantee:</p><ul><li>honesty;</li><li>safety;</li><li>legality;</li><li>intentions;</li><li>future conduct.</li></ul><p>Verification only indicates that certain information was reviewed according to our procedures at the time of verification.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-32">
+  <div class="section-heading">
+    <span class="section-number">32</span>
+    <h2>Premium Services</h2>
+  </div>
+  <div class="section-content">
+    <p>Certain features may require payment.</p><p>Premium features may include:</p><ul><li>unlimited AI conversations;</li><li>increased AI matching;</li><li>advanced search;</li><li>enhanced profile features;</li><li>premium communities;</li><li>future subscription benefits.</li></ul><p>Premium features may change at any time.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-33">
+  <div class="section-heading">
+    <span class="section-number">33</span>
+    <h2>Billing</h2>
+  </div>
+  <div class="section-content">
+    <p>Subscriptions may automatically renew unless cancelled before renewal.</p><p>You authorize the applicable app store or payment processor to charge your selected payment method.</p><p>Taxes may be added where required.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-34">
+  <div class="section-heading">
+    <span class="section-number">34</span>
+    <h2>Free Trials</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may offer free trials.</p><p>Unless cancelled before the trial expires, paid subscriptions may begin automatically.</p><p>Users are responsible for managing subscriptions through the applicable app store.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-35">
+  <div class="section-heading">
+    <span class="section-number">35</span>
+    <h2>Refunds</h2>
+  </div>
+  <div class="section-content">
+    <p>Except where required by applicable law or the policies of Apple, Google, or another payment provider, payments are generally non-refundable.</p><p>Deleting the application does not automatically cancel a subscription.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-36">
+  <div class="section-heading">
+    <span class="section-number">36</span>
+    <h2>Pricing</h2>
+  </div>
+  <div class="section-content">
+    <p>Prices may change at any time.</p><p>Changes will generally apply to future billing cycles unless otherwise permitted by applicable law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-37">
+  <div class="section-heading">
+    <span class="section-number">37</span>
+    <h2>Promotions</h2>
+  </div>
+  <div class="section-content">
+    <p>Promotional offers:</p><ul><li>may expire;</li><li>may be withdrawn;</li><li>may be modified;</li><li>may be limited to certain users;</li><li>may not be combined.</li></ul><p>Mendai reserves the right to determine eligibility.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-38">
+  <div class="section-heading">
+    <span class="section-number">38</span>
+    <h2>Data Storage</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may store:</p><ul><li>account information;</li><li>conversations;</li><li>AI interactions;</li><li>uploaded files;</li><li>preferences;</li><li>moderation history;</li><li>security logs;</li><li>device information.</li></ul><p>Storage periods may vary depending upon legal obligations, operational needs, safety requirements, and account status.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-39">
+  <div class="section-heading">
+    <span class="section-number">39</span>
+    <h2>Backups</h2>
+  </div>
+  <div class="section-content">
+    <p>Users are responsible for maintaining their own copies of important information.</p><p>Mendai does not guarantee permanent storage of any content.</p><p>Content may be deleted due to:</p><ul><li>account closure;</li><li>moderation;</li><li>technical failures;</li><li>legal requirements;</li><li>storage limitations.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-40">
+  <div class="section-heading">
+    <span class="section-number">40</span>
+    <h2>Privacy</h2>
+  </div>
+  <div class="section-content">
+    <p>Use of Mendai is also governed by the Mendai Privacy Policy.</p><p>In the event of a conflict between these Terms and the Privacy Policy regarding privacy practices, the Privacy Policy will control with respect to those practices.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-41">
+  <div class="section-heading">
+    <span class="section-number">41</span>
+    <h2>Security</h2>
+  </div>
+  <div class="section-content">
+    <p>Although Mendai employs commercially reasonable security measures, no online platform can guarantee absolute security.</p><p>Users acknowledge that:</p><ul><li>data breaches may occur;</li><li>unauthorized access may occur;</li><li>technical failures may occur.</li></ul><p>Users should maintain strong passwords and enable available security features.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-42">
+  <div class="section-heading">
+    <span class="section-number">42</span>
+    <h2>Third-Party Services</h2>
+  </div>
+  <div class="section-content">
+    <p>The Service may integrate with third-party providers including:</p><ul><li>Apple;</li><li>Google;</li><li>payment processors;</li><li>analytics providers;</li><li>cloud hosting providers;</li><li>customer support providers.</li></ul><p>Mendai is not responsible for third-party services, policies, or availability.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-43">
+  <div class="section-heading">
+    <span class="section-number">43</span>
+    <h2>Beta Features</h2>
+  </div>
+  <div class="section-content">
+    <p>Experimental features may contain:</p><ul><li>bugs;</li><li>errors;</li><li>inaccuracies;</li><li>interruptions;</li><li>incomplete functionality.</li></ul><p>Users participate in beta features at their own risk.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-44">
+  <div class="section-heading">
+    <span class="section-number">44</span>
+    <h2>Future Features</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may introduce new features, products, AI capabilities, subscriptions, or services.</p><p>Such features may be governed by additional terms.</p><p>Continued use of new features constitutes acceptance of applicable additional terms where permitted by law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-45">
+  <div class="section-heading">
+    <span class="section-number">45</span>
+    <h2>Prohibited Activities</h2>
+  </div>
+  <div class="section-content">
+    <p>Users agree that they shall not directly or indirectly use the Service to:</p><ul><li>violate any applicable law or regulation;</li><li>violate another person’s rights;</li><li>harass, intimidate, threaten, or stalk another individual;</li><li>engage in hate speech or discrimination;</li><li>impersonate another individual or organization;</li><li>create fake accounts;</li><li>purchase, sell, or transfer accounts without authorization;</li><li>distribute malware, ransomware, spyware, or malicious code;</li><li>attempt unauthorized access to any system;</li><li>interfere with platform security;</li><li>reverse engineer, decompile, disassemble, or otherwise attempt to discover source code except where expressly permitted by law;</li><li>scrape, crawl, harvest, or collect data without authorization;</li><li>spam or distribute unsolicited communications;</li><li>manipulate AI systems or attempt to bypass safety measures;</li><li>upload viruses or corrupted files;</li><li>post illegal, fraudulent, defamatory, or obscene content;</li><li>exploit minors;</li><li>facilitate human trafficking;</li><li>promote terrorism or violent extremist activity;</li><li>encourage self-harm or violence;</li><li>engage in financial scams or phishing;</li><li>distribute counterfeit goods or services;</li><li>infringe copyrights, trademarks, patents, or other intellectual property rights;</li><li>interfere with another user’s enjoyment of the Service.</li></ul><p>Mendai reserves the right to determine, in its sole discretion, whether conduct violates these Terms.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-46">
+  <div class="section-heading">
+    <span class="section-number">46</span>
+    <h2>Artificial Intelligence Misuse</h2>
+  </div>
+  <div class="section-content">
+    <p>Users may not intentionally use Mendai’s AI systems to:</p><ul><li>generate illegal content;</li><li>create deceptive or fraudulent communications;</li><li>impersonate another individual without authorization;</li><li>harass or threaten others;</li><li>automate spam or mass messaging;</li><li>manipulate platform rankings or recommendations;</li><li>attempt to discover confidential system prompts or proprietary AI models;</li><li>interfere with the operation of AI systems.</li></ul><p>Mendai may suspend or terminate access for AI misuse without prior notice where permitted by law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-47">
+  <div class="section-heading">
+    <span class="section-number">47</span>
+    <h2>Fraud Prevention</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may investigate suspected fraud, abuse, or security incidents.</p><p>Without limiting any other rights, Mendai may:</p><ul><li>temporarily restrict accounts;</li><li>delay transactions or subscriptions where appropriate;</li><li>request identity verification;</li><li>require additional documentation;</li><li>cooperate with financial institutions;</li><li>cooperate with law enforcement.</li></ul><p>Nothing in these Terms requires Mendai to complete an investigation within a specific timeframe.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-48">
+  <div class="section-heading">
+    <span class="section-number">48</span>
+    <h2>Reporting Illegal Activity</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may preserve, disclose, or report information when reasonably necessary to:</p><ul><li>comply with applicable law;</li><li>respond to legal process;</li><li>protect users;</li><li>protect public safety;</li><li>investigate criminal activity;</li><li>protect Mendai’s legal rights or property.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-49">
+  <div class="section-heading">
+    <span class="section-number">49</span>
+    <h2>Suspension of Accounts</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may temporarily suspend any account if it reasonably believes that:</p><ul><li>these Terms have been violated;</li><li>the account presents a security risk;</li><li>the account is involved in fraud;</li><li>illegal activity may have occurred;</li><li>continued access could harm other users or the Service.</li></ul><p>During suspension, access to some or all features may be restricted.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-50">
+  <div class="section-heading">
+    <span class="section-number">50</span>
+    <h2>Permanent Termination</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may permanently terminate an account for reasons including, but not limited to:</p><ul><li>repeated violations of these Terms;</li><li>severe misconduct;</li><li>illegal activity;</li><li>abuse of AI systems;</li><li>exploitation of other users;</li><li>fraudulent conduct;</li><li>threats or violence;</li><li>child safety violations;</li><li>intellectual property infringement;</li><li>creation of multiple accounts to evade enforcement.</li></ul><p>Termination may occur without prior notice where permitted by applicable law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-51">
+  <div class="section-heading">
+    <span class="section-number">51</span>
+    <h2>Effect of Termination</h2>
+  </div>
+  <div class="section-content">
+    <p>Upon termination:</p><ul><li>your right to use the Service immediately ends;</li><li>subscriptions may terminate subject to applicable billing terms;</li><li>access to stored content may be removed;</li><li>usernames may become unavailable or reassigned where permitted;</li><li>certain information may be retained as required by law or for legitimate business purposes.</li></ul><p>Termination does not relieve users of obligations incurred before termination.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-52">
+  <div class="section-heading">
+    <span class="section-number">52</span>
+    <h2>Service Availability</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai does not guarantee that the Service will always be:</p><ul><li>uninterrupted;</li><li>error-free;</li><li>secure;</li><li>available in every country;</li><li>compatible with every device;</li><li>free of defects.</li></ul><p>Maintenance, outages, upgrades, and technical failures may occur.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-53">
+  <div class="section-heading">
+    <span class="section-number">53</span>
+    <h2>Changes to the Service</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may, at any time and without liability to the fullest extent permitted by law:</p><ul><li>modify features;</li><li>discontinue features;</li><li>redesign the application;</li><li>introduce new functionality;</li><li>remove functionality;</li><li>change pricing;</li><li>change AI models;</li><li>update matching algorithms;</li><li>restrict access to certain regions.</li></ul><p>Nothing in these Terms guarantees that any feature will remain available indefinitely.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-54">
+  <div class="section-heading">
+    <span class="section-number">54</span>
+    <h2>Disclaimer of Warranties</h2>
+  </div>
+  <div class="section-content">
+    <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SERVICE IS PROVIDED “AS IS,” “AS AVAILABLE,” AND “WITH ALL FAULTS.”</p><p>MENDAI EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO:</p><ul><li>MERCHANTABILITY;</li><li>FITNESS FOR A PARTICULAR PURPOSE;</li><li>TITLE;</li><li>NON-INFRINGEMENT;</li><li>ACCURACY;</li><li>RELIABILITY;</li><li>SECURITY;</li><li>AVAILABILITY;</li><li>SATISFACTORY QUALITY.</li></ul><p>Mendai does not warrant that:</p><ul><li>AI responses are accurate;</li><li>AI matches are compatible;</li><li>users are truthful;</li><li>conversations will continue;</li><li>friendships or relationships will form;</li><li>emotional outcomes will improve;</li><li>recommendations will be correct.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-55">
+  <div class="section-heading">
+    <span class="section-number">55</span>
+    <h2>User Interactions Disclaimer</h2>
+  </div>
+  <div class="section-content">
+    <p>Users are solely responsible for their interactions with other users.</p><p>Mendai does not supervise every conversation.</p><p>Mendai is not responsible for:</p><ul><li>user behavior;</li><li>offensive conduct;</li><li>criminal acts;</li><li>fraud;</li><li>harassment;</li><li>identity misrepresentation;</li><li>emotional distress arising from user interactions.</li></ul><p>Users assume all risks associated with communicating or meeting with other users.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-56">
+  <div class="section-heading">
+    <span class="section-number">56</span>
+    <h2>No Guarantee of Results</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai makes no guarantee regarding:</p><ul><li>friendship formation;</li><li>relationship success;</li><li>compatibility;</li><li>emotional well-being;</li><li>networking opportunities;</li><li>business opportunities;</li><li>career advancement;</li><li>mental health outcomes;</li><li>community engagement.</li></ul><p>Individual experiences will vary.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-57">
+  <div class="section-heading">
+    <span class="section-number">57</span>
+    <h2>Limitation of Liability</h2>
+  </div>
+  <div class="section-content">
+    <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, MENDAI, ITS PARENT COMPANIES, SUBSIDIARIES, AFFILIATES, OFFICERS, DIRECTORS, SHAREHOLDERS, EMPLOYEES, CONTRACTORS, AGENTS, SUCCESSORS, AND ASSIGNS SHALL NOT BE LIABLE FOR ANY:</p><ul><li>INDIRECT DAMAGES;</li><li>INCIDENTAL DAMAGES;</li><li>SPECIAL DAMAGES;</li><li>EXEMPLARY DAMAGES;</li><li>CONSEQUENTIAL DAMAGES;</li><li>PUNITIVE DAMAGES;</li><li>LOSS OF PROFITS;</li><li>LOSS OF REVENUE;</li><li>LOSS OF BUSINESS;</li><li>LOSS OF GOODWILL;</li><li>LOSS OF OPPORTUNITY;</li><li>LOSS OF DATA;</li><li>BUSINESS INTERRUPTION;</li><li>PERSONAL INJURY;</li><li>EMOTIONAL DISTRESS;</li><li>REPUTATIONAL HARM;</li><li>PROPERTY DAMAGE;</li><li>DAMAGES ARISING FROM USER INTERACTIONS;</li><li>DAMAGES ARISING FROM AI RECOMMENDATIONS;</li><li>DAMAGES ARISING FROM TECHNICAL FAILURES,</li></ul><p>WHETHER BASED ON CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY, WARRANTY, OR ANY OTHER LEGAL THEORY, EVEN IF MENDAI HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-58">
+  <div class="section-heading">
+    <span class="section-number">58</span>
+    <h2>Liability Cap</h2>
+  </div>
+  <div class="section-content">
+    <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, MENDAI’S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THE SERVICE SHALL NOT EXCEED THE GREATER OF:</p><ul><li>THE TOTAL AMOUNT PAID BY THE USER TO MENDAI DURING THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM; OR</li><li>US$100.00.</li></ul><p>Some jurisdictions do not permit certain liability limitations. In those jurisdictions, the above limitation shall apply only to the maximum extent permitted by law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-59">
+  <div class="section-heading">
+    <span class="section-number">59</span>
+    <h2>Indemnification</h2>
+  </div>
+  <div class="section-content">
+    <p>You agree to defend, indemnify, and hold harmless Mendai, its affiliates, officers, directors, employees, contractors, licensors, successors, and agents from and against any and all claims, demands, actions, proceedings, liabilities, damages, judgments, settlements, fines, penalties, losses, costs, and expenses (including reasonable attorneys’ fees and court costs) arising out of or relating to:</p><ul><li>your use of the Service;</li><li>your violation of these Terms;</li><li>your violation of any law or regulation;</li><li>your infringement of another person’s rights;</li><li>content you submit;</li><li>your interactions with other users;</li><li>your misuse of AI features;</li><li>your negligent or intentional misconduct.</li></ul><p>Mendai reserves the right, at its own expense, to assume the exclusive defense and control of any matter otherwise subject to indemnification. You agree to cooperate fully in the defense of such matters.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-60">
+  <div class="section-heading">
+    <span class="section-number">60</span>
+    <h2>Release of Claims Between Users</h2>
+  </div>
+  <div class="section-content">
+    <p>To the fullest extent permitted by law, you release Mendai from claims arising solely from disputes between users.</p><p>Mendai is not obligated to resolve interpersonal disputes and may, but is not required to, assist in investigating reported issues.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-61">
+  <div class="section-heading">
+    <span class="section-number">61</span>
+    <h2>Electronic Communications</h2>
+  </div>
+  <div class="section-content">
+    <p>By creating an account or using Mendai, you consent to receive communications from Mendai electronically, including through:</p><ul><li>email;</li><li>in-app notifications;</li><li>SMS or text messages (where you have opted in);</li><li>push notifications;</li><li>website notices; and</li><li>other electronic means.</li></ul><p>You agree that electronic communications satisfy any legal requirement that such communications be in writing.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-62">
+  <div class="section-heading">
+    <span class="section-number">62</span>
+    <h2>Notices</h2>
+  </div>
+  <div class="section-content">
+    <p>Official legal notices from Mendai may be provided by:</p><ul><li>email associated with your account;</li><li>posting within the Service;</li><li>publication on the Mendai website;</li><li>any other reasonable method permitted by law.</li></ul><p>It is your responsibility to keep your contact information current.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-63">
+  <div class="section-heading">
+    <span class="section-number">63</span>
+    <h2>Governing Law</h2>
+  </div>
+  <div class="section-content">
+    <p>Except where prohibited by applicable law, these Terms shall be governed by and interpreted under the laws of the State of Florida, without regard to conflict-of-law principles.</p><p>Nothing in these Terms limits any non-waivable consumer rights provided by applicable law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-64">
+  <div class="section-heading">
+    <span class="section-number">64</span>
+    <h2>Jurisdiction</h2>
+  </div>
+  <div class="section-content">
+    <p>Except where arbitration is required or prohibited by law, you agree that any legal proceeding relating to these Terms shall be brought in the state or federal courts located in Florida.</p><p>You consent to the personal jurisdiction of those courts.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-65">
+  <div class="section-heading">
+    <span class="section-number">65</span>
+    <h2>Informal Resolution</h2>
+  </div>
+  <div class="section-content">
+    <p>Before filing a lawsuit or arbitration, both parties agree to make a good-faith effort to resolve the dispute informally.</p><p>A party seeking to resolve a dispute should provide written notice describing:</p><ul><li>the issue;</li><li>relevant facts;</li><li>requested relief; and</li><li>supporting information reasonably necessary to evaluate the claim.</li></ul><p>The parties agree to attempt informal resolution before initiating formal proceedings unless immediate relief is necessary.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-66">
+  <div class="section-heading">
+    <span class="section-number">66</span>
+    <h2>Binding Arbitration</h2>
+  </div>
+  <div class="section-content">
+    <p>To the fullest extent permitted by applicable law, disputes arising from or relating to these Terms or the Service shall be resolved by binding individual arbitration rather than in court, except where prohibited by law or where a claim qualifies for small claims court.</p><p>The arbitrator shall have exclusive authority to resolve disputes regarding:</p><ul><li>interpretation of these Terms;</li><li>enforceability of these Terms;</li><li>scope of the arbitration agreement;</li><li>claims arising from use of the Service.</li></ul><p>The arbitration shall be conducted under the applicable rules of the selected arbitration provider unless the parties agree otherwise.</p><p>Nothing in this section prevents either party from seeking temporary injunctive relief to protect intellectual property or confidential information where permitted by law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-67">
+  <div class="section-heading">
+    <span class="section-number">67</span>
+    <h2>Class Action Waiver</h2>
+  </div>
+  <div class="section-content">
+    <p>To the fullest extent permitted by applicable law, you and Mendai agree that all claims shall be brought only in an individual capacity.</p><p>You agree not to participate in:</p><ul><li>class actions;</li><li>class arbitrations;</li><li>representative actions;</li><li>consolidated proceedings;</li><li>private attorney general actions, where waivable by law.</li></ul><p>If this waiver is found unenforceable for a particular claim, only that claim shall proceed as required by applicable law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-68">
+  <div class="section-heading">
+    <span class="section-number">68</span>
+    <h2>Jury Trial Waiver</h2>
+  </div>
+  <div class="section-content">
+    <p>Where permitted by law, you knowingly and voluntarily waive any right to a jury trial for disputes arising under these Terms.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-69">
+  <div class="section-heading">
+    <span class="section-number">69</span>
+    <h2>Injunctive Relief</h2>
+  </div>
+  <div class="section-content">
+    <p>Nothing in these Terms prevents Mendai from seeking injunctive or equitable relief to protect:</p><ul><li>intellectual property;</li><li>confidential information;</li><li>platform security;</li><li>proprietary technology;</li><li>trade secrets.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-70">
+  <div class="section-heading">
+    <span class="section-number">70</span>
+    <h2>Force Majeure</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai shall not be liable for delays or failures caused by circumstances beyond its reasonable control, including:</p><ul><li>natural disasters;</li><li>hurricanes;</li><li>floods;</li><li>earthquakes;</li><li>fires;</li><li>pandemics;</li><li>epidemics;</li><li>acts of government;</li><li>labor disputes;</li><li>cyberattacks;</li><li>internet outages;</li><li>utility failures;</li><li>war;</li><li>terrorism;</li><li>civil unrest;</li><li>shortages of materials or services.</li></ul><p>Performance affected by such events may be suspended for the duration of the event.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-71">
+  <div class="section-heading">
+    <span class="section-number">71</span>
+    <h2>Export Compliance</h2>
+  </div>
+  <div class="section-content">
+    <p>You agree to comply with all applicable export control and sanctions laws.</p><p>You represent that you are not located in a jurisdiction subject to comprehensive sanctions that would prohibit your use of the Service under applicable law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-72">
+  <div class="section-heading">
+    <span class="section-number">72</span>
+    <h2>Assignment</h2>
+  </div>
+  <div class="section-content">
+    <p>You may not assign or transfer these Terms or your account without Mendai’s prior written consent.</p><p>Mendai may assign these Terms in connection with:</p><ul><li>mergers;</li><li>acquisitions;</li><li>corporate restructuring;</li><li>sale of assets;</li><li>financing transactions; or</li><li>operation of the business.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-73">
+  <div class="section-heading">
+    <span class="section-number">73</span>
+    <h2>Third-Party Beneficiaries</h2>
+  </div>
+  <div class="section-content">
+    <p>Except as expressly stated, these Terms do not create rights in any third party.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-74">
+  <div class="section-heading">
+    <span class="section-number">74</span>
+    <h2>Entire Agreement</h2>
+  </div>
+  <div class="section-content">
+    <p>These Terms, together with the Privacy Policy and any additional terms applicable to specific features, constitute the entire agreement between you and Mendai regarding the Service and supersede prior agreements relating to the same subject matter.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-75">
+  <div class="section-heading">
+    <span class="section-number">75</span>
+    <h2>Severability</h2>
+  </div>
+  <div class="section-content">
+    <p>If any provision of these Terms is determined by a court or arbitrator of competent jurisdiction to be invalid, illegal, or unenforceable, the remaining provisions shall remain in full force and effect.</p><p>Any unenforceable provision shall be interpreted or modified only to the extent necessary to make it enforceable while preserving its intent to the greatest extent permitted by law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-76">
+  <div class="section-heading">
+    <span class="section-number">76</span>
+    <h2>No Waiver</h2>
+  </div>
+  <div class="section-content">
+    <p>Failure by Mendai to enforce any provision of these Terms shall not constitute a waiver of that provision or any other provision.</p><p>Any waiver must be in writing and signed by an authorized representative of Mendai.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-77">
+  <div class="section-heading">
+    <span class="section-number">77</span>
+    <h2>Survival</h2>
+  </div>
+  <div class="section-content">
+    <p>The following provisions shall survive termination of these Terms to the extent applicable:</p><ul><li>ownership rights;</li><li>licenses granted by users;</li><li>intellectual property provisions;</li><li>disclaimers;</li><li>limitation of liability;</li><li>indemnification;</li><li>dispute resolution;</li><li>arbitration;</li><li>governing law;</li><li>jurisdiction;</li><li>confidentiality obligations;</li><li>any provision that by its nature should survive termination.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-78">
+  <div class="section-heading">
+    <span class="section-number">78</span>
+    <h2>Relationship of the Parties</h2>
+  </div>
+  <div class="section-content">
+    <p>Nothing in these Terms creates:</p><ul><li>a partnership;</li><li>joint venture;</li><li>agency relationship;</li><li>employment relationship; or</li><li>fiduciary relationship</li></ul><p>between you and Mendai.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-79">
+  <div class="section-heading">
+    <span class="section-number">79</span>
+    <h2>Headings</h2>
+  </div>
+  <div class="section-content">
+    <p>Section titles and headings are provided solely for convenience and shall not affect the interpretation of these Terms.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-80">
+  <div class="section-heading">
+    <span class="section-number">80</span>
+    <h2>Language</h2>
+  </div>
+  <div class="section-content">
+    <p>These Terms are drafted in the English language.</p><p>If Mendai provides translated versions, the English version shall control to the extent permitted by applicable law in the event of a conflict.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-81">
+  <div class="section-heading">
+    <span class="section-number">81</span>
+    <h2>App Store Terms</h2>
+  </div>
+  <div class="section-content">
+    <p>If you download Mendai through the Apple App Store or Google Play, you acknowledge that:</p><ul><li>Apple and Google are not parties to these Terms.</li><li>Apple and Google are not responsible for the Service.</li><li>Your use of the app must comply with the applicable app store terms.</li><li>Apple and Google are third-party beneficiaries of these Terms only to the extent required by their respective platform requirements.</li></ul>
+  </div>
+</section>
+<section class="policy-section" id="section-82">
+  <div class="section-heading">
+    <span class="section-number">82</span>
+    <h2>International Users</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may be available in multiple countries.</p><p>You are responsible for ensuring that your use of the Service complies with the laws applicable in your jurisdiction.</p><p>Access to certain features may be restricted based on geographic location, legal requirements, or operational considerations.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-83">
+  <div class="section-heading">
+    <span class="section-number">83</span>
+    <h2>Changes to These Terms</h2>
+  </div>
+  <div class="section-content">
+    <p>Mendai may update or modify these Terms from time to time.</p><p>If changes are material, Mendai may provide notice through the Service, by email, or by other reasonable means where required by law.</p><p>Your continued use of the Service after the effective date of revised Terms constitutes acceptance of those revised Terms to the extent permitted by law.</p>
+  </div>
+</section>
+<section class="policy-section" id="section-84">
+  <div class="section-heading">
+    <span class="section-number">84</span>
+    <h2>Contact Information</h2>
+  </div>
+  <div class="section-content">
+    <p>Questions regarding these Terms may be directed to:</p><p>Mended Family Inc. Doing Business As: Mendai</p><p>Email: <a class="inline-link" href="mailto:mendainetwork@gmail.com">mendainetwork@gmail.com</a> (replace with your actual support email)</p>
+  </div>
+</section>
+<section class="policy-section" id="section-85">
+  <div class="section-heading">
+    <span class="section-number">85</span>
+    <h2>Final Acknowledgment</h2>
+  </div>
+  <div class="section-content">
+    <p>By creating an account, downloading the application, accessing any feature of the Service, or continuing to use Mendai, you acknowledge that:</p><ul><li>you have read these Terms in their entirety;</li><li>you understand these Terms;</li><li>you agree to be legally bound by these Terms;</li><li>you understand that AI-generated recommendations and responses may be inaccurate or incomplete;</li><li>you understand that interactions with other users are solely your responsibility;</li><li>you assume the risks associated with using an online social networking platform; and</li><li>you agree to comply with all applicable laws while using the Service.</li></ul>
+  </div>
+</section>
+      </article>
+    </div>
+
+    <footer class="footer">
+      <strong>Mended Family Inc.</strong> &middot; Doing Business As: Mendai
+      <br />
+      <a class="back-to-top" href="#top">Back to top</a>
+    </footer>
+  </main>
+</body>
+</html>
